@@ -1,0 +1,20 @@
+name: Publish installer
+on:
+  push:
+    branches: [incoming]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make a download from each new installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in incoming/*/; do
+            tag=$(basename "$d")
+            gh release create "$tag" "$d"*.exe --target main --title "$tag" --notes "Free 3-day trial. Buy a licence at https://kodaence.gumroad.com" || gh release upload "$tag" "$d"*.exe --clobber
+          done
+          git push origin --delete incoming
