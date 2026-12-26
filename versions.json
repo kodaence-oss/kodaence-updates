@@ -20,13 +20,16 @@
   "size": 64792929
  },
  "imagedownloader": {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-26",
   "notes": [
-   "First release"
+   "Saving explains any problem in plain words, and pictures that failed stay ticked so you can try again",
+   "Wikimedia Commons keeps working when it is busy",
+   "Pexels and Pixabay now say clearly that they need a free key",
+   "Clearer counts, and larger text fits the screen better"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/imagedownloader-1.0.0/KodaenceImageDownloader-Setup.exe",
-  "sha256": "3ee18c399b31713f1d9dd44142278267f065cf131ae7e3e1ce21ccd357a192bf",
-  "size": 20528720
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/imagedownloader-1.0.1/KodaenceImageDownloader-Setup.exe",
+  "sha256": "9727b934ec881a0e9d7e4b5fb07fddfc3051cb5fb140f714d7f82a14e784275a",
+  "size": 20534614
  }
 }
