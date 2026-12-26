@@ -1,13 +1,13 @@
 {
  "audiobookbinder": {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "date": "2026-12-26",
   "notes": [
-   "First release"
+   "The line at the top of the window now stops when there is nothing to do"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/audiobookbinder-3.0.0/KodaenceAudiobookBinder-Setup.exe",
-  "sha256": "b4f0bf655804f5aa8ca22d4234d2798d51e79975cf0167f292068c2a0978ab43",
-  "size": 29336472
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/audiobookbinder-3.0.1/KodaenceAudiobookBinder-Setup.exe",
+  "sha256": "249d32dc5093eb9e4c6adfc1f3c57aa82fcadce0050ab917c23730c0dcdf73c9",
+  "size": 29339944
  },
  "audiogram": {
   "version": "2.0.0",
