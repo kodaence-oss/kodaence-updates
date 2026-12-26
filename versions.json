@@ -1,0 +1,10 @@
+{
+ "audiobookbinder": {
+  "version": "3.0.0",
+  "date": "2026-12-26",
+  "notes": ["First release"],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/audiobookbinder-3.0.0/KodaenceAudiobookBinder-Setup.exe",
+  "sha256": "9ab377fa101fa9011e44a643e01e503d6731d7f24435ba1d411a7b58cd7bbdcb",
+  "size": 29340448
+ }
+}
