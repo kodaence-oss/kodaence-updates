@@ -20,16 +20,26 @@
   "size": 64792929
  },
  "imagedownloader": {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-12-26",
   "notes": [
-   "Saving explains any problem in plain words, and pictures that failed stay ticked so you can try again",
-   "Wikimedia Commons keeps working when it is busy",
-   "Pexels and Pixabay now say clearly that they need a free key",
-   "Clearer counts, and larger text fits the screen better"
+   "Clearer words and credits for NASA pictures",
+   "Skips the V&A when you've chosen business, because its pictures aren't for business",
+   "The guided tour points at the right things",
+   "Comfort settings fit the screen when the text is large"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/imagedownloader-1.0.1/KodaenceImageDownloader-Setup.exe",
-  "sha256": "9727b934ec881a0e9d7e4b5fb07fddfc3051cb5fb140f714d7f82a14e784275a",
-  "size": 20534614
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/imagedownloader-1.0.2/KodaenceImageDownloader-Setup.exe",
+  "sha256": "220e3bc5a1188d76811be12803e22960690e21d7cf0fd1f24920d2023474606e",
+  "size": 20531506
+ },
+ "backupbuddy": {
+  "version": "2.0.0",
+  "date": "2026-12-26",
+  "notes": [
+   "First release"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.0.0/KodaenceBackupBuddy-Setup.exe",
+  "sha256": "05796677f6348bcf8a29a4897fddfb3c76b9bbab684aa0a4164eb89b75d75138",
+  "size": 12301639
  }
 }
