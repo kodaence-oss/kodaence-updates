@@ -18,5 +18,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/audiogram-2.0.0/KodaenceAudiogram-Setup.exe",
   "sha256": "44030ce1ef142194d45a8c1bdfe1cdcc9ffab982df252a64a21af5bf297d1253",
   "size": 64792929
+ },
+ "imagedownloader": {
+  "version": "1.0.0",
+  "date": "2026-12-26",
+  "notes": [
+   "First release"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/imagedownloader-1.0.0/KodaenceImageDownloader-Setup.exe",
+  "sha256": "3ee18c399b31713f1d9dd44142278267f065cf131ae7e3e1ce21ccd357a192bf",
+  "size": 20528720
  }
 }
