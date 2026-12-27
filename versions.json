@@ -47,18 +47,19 @@
   "size": 12308752
  },
  "kodaencescanner": {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "date": "2026-12-27",
   "notes": [
-   "Clear new line icons throughout",
-   "Undo after clearing your pictures",
-   "Drop a list of words anywhere on the window",
-   "Says straight away when this PC is not on the internet",
-   "Quick-start guide, and a thanks and licences page"
+   "Clearing one session no longer empties the others",
+   "Undo works on both Clear buttons, for 20 seconds",
+   "New installs save pictures just as they are, instead of making them 800 x 500",
+   "Better matches from NASA and the Art Institute of Chicago",
+   "Damaged half-pictures are left out, and it tells you",
+   "Your own file names now include the subject"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.1/KODAENCEImageScanner-Setup.exe",
-  "sha256": "8181c7376cd296a69663009e0b7a391c3bf9a743b70c2d1d3bd72438c9e0887c",
-  "size": 11149355
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.2/KODAENCEImageScanner-Setup.exe",
+  "sha256": "6a9eefccdec9bda2b6072498fbfc3fc0f536c9113d941ebcd53ba4de2fbe4b49",
+  "size": 11150057
  },
  "barcodemaker": {
   "version": "2.0.1",
@@ -75,13 +76,17 @@
   "size": 21744331
  },
  "batchprint": {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2026-12-27",
   "notes": [
-   "First version on sale"
+   "Understands many more column names, and finds postcodes by sight",
+   "Tells you when nobody on the list has a postcode, town or company",
+   "Leaves out a title above your headings",
+   "QR codes and numbers go in a clear place on every design",
+   "Better with De Souza, McDonald and MacDonald in capitals"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batchprint-2.0.0/KodaenceBatchPrint-Setup.exe",
-  "sha256": "c5caac2e7bb1658f78cbcf9ffd2a91438867db0a682a23c028ed8ee9e578cb88",
-  "size": 24715220
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batchprint-2.0.1/KodaenceBatchPrint-Setup.exe",
+  "sha256": "a83b62ae800fe9e6b89919a16ca69354a1d7776ba6c89669e7ca445f7cb79154",
+  "size": 24719672
  }
 }
