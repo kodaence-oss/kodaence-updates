@@ -41,5 +41,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.0.1/KodaenceBackupBuddy-Setup.exe",
   "sha256": "9b45eb1092ff34fa1a552779a70ff89cfa98d39c2134b003114ca068c70adcfa",
   "size": 12300866
+ },
+ "kodaencescanner": {
+  "version": "2.0.0",
+  "date": "2026-12-27",
+  "notes": [
+   "Rebuilt from the ground up: 70+ sites, simple steps, a ZIP of everything"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.0/KODAENCEImageScanner-Setup.exe",
+  "sha256": "ecdb817b538b9aeb994894d61974c54bb9ca4b4102fe34de26aed7c72f7524df",
+  "size": 11140027
  }
 }
