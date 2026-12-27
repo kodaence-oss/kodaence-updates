@@ -33,14 +33,17 @@
   "size": 20531506
  },
  "backupbuddy": {
-  "version": "2.0.1",
-  "date": "2026-12-26",
+  "version": "2.1.0",
+  "date": "2026-12-27",
   "notes": [
-   "Tells you sooner if the place you choose is on the same disk as your files"
+   "Undo after putting files back, and after removing a backup from the list",
+   "Drop a folder on New backup to add it",
+   "Use the same set-up on another PC: save it, open it there, and carry on from the drive",
+   "New help pages for everyday and advanced use"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.0.1/KodaenceBackupBuddy-Setup.exe",
-  "sha256": "9b45eb1092ff34fa1a552779a70ff89cfa98d39c2134b003114ca068c70adcfa",
-  "size": 12300866
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.1.0/KodaenceBackupBuddy-Setup.exe",
+  "sha256": "e90bbdeb234ffa56c9dcbe57dda9ad0cca5b493ecb7691b999ff3782256db771",
+  "size": 12308797
  },
  "kodaencescanner": {
   "version": "2.0.0",
