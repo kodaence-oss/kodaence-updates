@@ -13,8 +13,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          shopt -s nullglob
           for d in incoming/*/; do
             tag=$(basename "$d")
-            gh release create "$tag" "$d"*.exe --target main --title "$tag" --notes "Free 3-day trial. Buy a licence at https://kodaence.gumroad.com" || gh release upload "$tag" "$d"*.exe --clobber
+            from="$d"
+            parts=("$d"*.part*)
+            if [ ${#parts[@]} -gt 0 ]; then
+              from="whole/$tag/"
+              mkdir -p "$from"
+              name=$(basename "${parts[0]%.part*}")
+              cat "${parts[@]}" > "$from$name"
+              cp "$d"*.sha256 "$from"
+              (cd "$from" && sha256sum -c ./*.sha256)
+            fi
+            gh release create "$tag" "$from"*.exe --target main --title "$tag" --notes "Free 3-day trial. Buy a licence at https://kodaence.gumroad.com" || gh release upload "$tag" "$from"*.exe --clobber
           done
           git push origin --delete incoming
