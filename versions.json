@@ -57,13 +57,17 @@
   "size": 11140027
  },
  "barcodemaker": {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2026-12-27",
   "notes": [
-   "First release"
+   "Reads Shopify's newest lists, WooCommerce sale prices, and sizes with colours",
+   "Sharper bars on label printers",
+   "Save your label set-ups, and share them with another PC",
+   "Drop a list on the window",
+   "Undo after bringing in a list or making a run of numbers"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/barcodemaker-2.0.0/KodaenceBarcodeMaker-Setup.exe",
-  "sha256": "cf630282f6ba0e3bc08ed26edb3aff82c0ca1b5722acf88caee63faef7f8c576",
-  "size": 21732824
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/barcodemaker-2.0.1/KodaenceBarcodeMaker-Setup.exe",
+  "sha256": "ad1beec5d7be5dcd3db5e0b8c85741d10cc19fbdcf75558630e03645f8a483f7",
+  "size": 21744331
  }
 }
