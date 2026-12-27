@@ -47,14 +47,18 @@
   "size": 12308752
  },
  "kodaencescanner": {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2026-12-27",
   "notes": [
-   "Rebuilt from the ground up: 70+ sites, simple steps, a ZIP of everything"
+   "Clear new line icons throughout",
+   "Undo after clearing your pictures",
+   "Drop a list of words anywhere on the window",
+   "Says straight away when this PC is not on the internet",
+   "Quick-start guide, and a thanks and licences page"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.0/KODAENCEImageScanner-Setup.exe",
-  "sha256": "ecdb817b538b9aeb994894d61974c54bb9ca4b4102fe34de26aed7c72f7524df",
-  "size": 11140027
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.1/KODAENCEImageScanner-Setup.exe",
+  "sha256": "8181c7376cd296a69663009e0b7a391c3bf9a743b70c2d1d3bd72438c9e0887c",
+  "size": 11149355
  },
  "barcodemaker": {
   "version": "2.0.1",
