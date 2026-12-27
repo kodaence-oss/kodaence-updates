@@ -33,17 +33,18 @@
   "size": 20531506
  },
  "backupbuddy": {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "date": "2026-12-27",
   "notes": [
    "Undo after putting files back, and after removing a backup from the list",
    "Drop a folder on New backup to add it",
    "Use the same set-up on another PC: save it, open it there, and carry on from the drive",
-   "New help pages for everyday and advanced use"
+   "New help pages for everyday and advanced use",
+   "Removing the program now takes its Start with Windows setting away too"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.1.0/KodaenceBackupBuddy-Setup.exe",
-  "sha256": "e90bbdeb234ffa56c9dcbe57dda9ad0cca5b493ecb7691b999ff3782256db771",
-  "size": 12308797
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/backupbuddy-2.1.1/KodaenceBackupBuddy-Setup.exe",
+  "sha256": "bc04bc617f8d6e6a3be81ff2768a1fc239364c5609cef6d6cf66f11b9938536a",
+  "size": 12308752
  },
  "kodaencescanner": {
   "version": "2.0.0",
