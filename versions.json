@@ -51,5 +51,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.0/KODAENCEImageScanner-Setup.exe",
   "sha256": "ecdb817b538b9aeb994894d61974c54bb9ca4b4102fe34de26aed7c72f7524df",
   "size": 11140027
+ },
+ "barcodemaker": {
+  "version": "2.0.0",
+  "date": "2026-12-27",
+  "notes": [
+   "First release"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/barcodemaker-2.0.0/KodaenceBarcodeMaker-Setup.exe",
+  "sha256": "cf630282f6ba0e3bc08ed26edb3aff82c0ca1b5722acf88caee63faef7f8c576",
+  "size": 21732824
  }
 }
