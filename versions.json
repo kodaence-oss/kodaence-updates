@@ -69,5 +69,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/barcodemaker-2.0.1/KodaenceBarcodeMaker-Setup.exe",
   "sha256": "ad1beec5d7be5dcd3db5e0b8c85741d10cc19fbdcf75558630e03645f8a483f7",
   "size": 21744331
+ },
+ "batchprint": {
+  "version": "2.0.0",
+  "date": "2026-12-27",
+  "notes": [
+   "First version on sale"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batchprint-2.0.0/KodaenceBatchPrint-Setup.exe",
+  "sha256": "c5caac2e7bb1658f78cbcf9ffd2a91438867db0a682a23c028ed8ee9e578cb88",
+  "size": 24715220
  }
 }
