@@ -88,5 +88,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batchprint-2.0.2/KodaenceBatchPrint-Setup.exe",
   "sha256": "d39f1273027d0a38c091a9f2bf66381a636944a44795ae391c571e005d12054b",
   "size": 24726582
+ },
+ "batterybuddy": {
+  "version": "2.0.1",
+  "date": "2027-01-01",
+  "notes": [
+   "First release"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batterybuddy-2.0.1/KodaenceBatteryBuddy-Setup.exe",
+  "sha256": "935f6a9aed8c8f01e2bb9769a2dc61b69397f8245732e745b9c3715d92c5ad4d",
+  "size": 17741799
  }
 }
