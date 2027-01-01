@@ -47,15 +47,15 @@
   "size": 12308752
  },
  "kodaencescanner": {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "date": "2027-01-01",
   "notes": [
-   "Openverse (CC) pictures show again",
+   "Openverse pictures show again",
    "Says plainly when the Art Institute's website wants proof you're human"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.4/KODAENCEImageScanner-Setup.exe",
-  "sha256": "8bc7c585392a2a8bc24f774392a5b6dbf430d3669b27088714da58193da3eed2",
-  "size": 11155781
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.5/KODAENCEImageScanner-Setup.exe",
+  "sha256": "bb14098935ce2d87e17c2f1f89157f736702a2b25890b2b19e3d2759e64adf43",
+  "size": 11153133
  },
  "barcodemaker": {
   "version": "2.0.1",
