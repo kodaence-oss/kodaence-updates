@@ -90,13 +90,14 @@
   "size": 24726582
  },
  "batterybuddy": {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "date": "2027-01-01",
   "notes": [
+   "Steadier time left",
    "First release"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batterybuddy-2.0.1/KodaenceBatteryBuddy-Setup.exe",
-  "sha256": "935f6a9aed8c8f01e2bb9769a2dc61b69397f8245732e745b9c3715d92c5ad4d",
-  "size": 17741799
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batterybuddy-2.0.2/KodaenceBatteryBuddy-Setup.exe",
+  "sha256": "b49224571538475856903220b1c813480940047ea63a425a97bebd2f6fe7f0cf",
+  "size": 17743947
  }
 }
