@@ -47,19 +47,15 @@
   "size": 12308752
  },
  "kodaencescanner": {
-  "version": "2.0.3",
-  "date": "2026-12-27",
+  "version": "2.0.4",
+  "date": "2027-01-01",
   "notes": [
-   "Remembers which sites you ticked",
-   "None now unticks every site",
-   "Everyday starts with sites that suit most words",
-   "Better animal matches, and closer matches from Wellcome",
-   "The pictures come into view on a small screen",
-   "Stars and Undo stay with the right pictures"
+   "Openverse (CC) pictures show again",
+   "Says plainly when the Art Institute's website wants proof you're human"
   ],
-  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.3/KODAENCEImageScanner-Setup.exe",
-  "sha256": "e2d6347927e6940c26bf41895a09cb988d4d37865172be5c656decf875d3a574",
-  "size": 11152858
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/kodaencescanner-2.0.4/KODAENCEImageScanner-Setup.exe",
+  "sha256": "8bc7c585392a2a8bc24f774392a5b6dbf430d3669b27088714da58193da3eed2",
+  "size": 11155781
  },
  "barcodemaker": {
   "version": "2.0.1",
