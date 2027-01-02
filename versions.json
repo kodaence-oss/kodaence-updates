@@ -95,5 +95,15 @@
   "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/batterybuddy-2.0.2/KodaenceBatteryBuddy-Setup.exe",
   "sha256": "b49224571538475856903220b1c813480940047ea63a425a97bebd2f6fe7f0cf",
   "size": 17743947
+ },
+ "bigfilefinder": {
+  "version": "2.0.1",
+  "date": "2027-01-02",
+  "notes": [
+   "First release"
+  ],
+  "url": "https://github.com/kodaence-oss/kodaence-updates/releases/download/bigfilefinder-2.0.1/KodaenceBigFileFinder-Setup.exe",
+  "sha256": "c0ced45f08405af6701fc11d99df4497618918816072d52e5cffcc870748fd07",
+  "size": 12344882
  }
 }
